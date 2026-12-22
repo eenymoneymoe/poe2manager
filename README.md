@@ -2,6 +2,8 @@
 
 [Русский](README.ru.md)
 
+FPS BOOSTER / MAP REVEAL / SKIN CHANGER / ZOOM HACK / PRICE CHECK
+
 Adjust effects, camera and map settings in Path of Exile 2, change how your gear looks, and see estimated loot prices while you play.
 
 **Supported game version** — Path of Exile 2 on Steam for Windows x64. The standalone and Epic clients are unsupported for game file changes.
